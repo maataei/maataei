@@ -1,0 +1,370 @@
+body {
+    position: relative;
+}
+
+header {
+    position: absolute;
+
+    nav {
+        background-color: rgb(41 46 83 / 30%);
+        width: 70%;
+        height: 5rem;
+        margin: 35px 240px;
+        border-radius: 12px;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 1000;
+    }
+
+
+    div>span {
+        position: absolute;
+        background-color: rgb(41 46 83 / 100%);
+        color: white;
+        font-size: 30px;
+        border-radius: 10px;
+        margin-top: 14px;
+        margin-right: 35px;
+        padding: 4px;
+
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        margin-top: 25px;
+        margin-right: 500px;
+
+        li {
+            list-style: none;
+
+            a {
+                text-decoration: none;
+                color: white;
+                font-size: 16px;
+                padding: 35px;
+
+            }
+        }
+    }
+
+    a:active {
+        color: #3544b2;
+
+    }
+
+    a:hover {
+        border-bottom: 2px solid #3544b2;
+        padding-bottom: 4px;
+    }
+}
+
+
+#bord {
+    background-color: rgb(41 46 83 / 30%);
+    border: 1px solid rgb(41 46 83 / 30%);
+    border-radius: 10px;
+    width: 28%;
+    height: 25rem;
+    z-index: 1000;
+    top: 35%;
+    right: 35%;
+    //margin-top: 15rem;
+    //margin-right: 34rem;
+    position: absolute;
+    padding: 10px;
+
+    p {
+        color: white;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        color: white;
+        font-size: 33px;
+        text-align: center;
+    }
+
+}
+
+#skill {
+    position: absolute;
+    z-index: 1000;
+    top: 50%;
+    right: 33%;
+
+    span {
+        color: white;
+        margin: 30px;
+        border: 1px solid rgb(41 46 83 / 30%);
+        border-radius: 10px;
+        background-color: rgb(41 46 83 / 30%);
+        padding: 20px 20px;
+        display: inline-flex;
+    }
+
+    h2 {
+        color: white;
+        font-size: large;
+        text-align: center;
+
+    }
+}
+
+#bro {
+    border: 1px solid rgb(41 46 83 / 30%);
+    border-radius: 10px;
+    background-color: rgb(41 46 83 / 30%);
+    z-index: 1000;
+    width: 20%;
+    height: 20rem;
+    position: absolute;
+    top: 35%;
+    right: 42%;
+   
+
+    h2 {
+        color: white;
+        font-size: 30px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    span {
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+        font-size: 15px;
+    }
+   .imgyar{
+        width: 60%;
+        display: flex;
+        flex-direction: row;
+        margin-right: 30%;
+    }
+}
+
+.skills {
+    display: none;
+
+}
+
+.skills.active {
+    display: block;
+    animation: ata 900ms;
+}
+
+@keyframes ata {
+    from {
+        transform: translate(0, -13rem);
+    }
+
+    to {
+        transform: translate(0, 0);
+    }
+}
+
+
+@media screen and (max-width:1024px){
+header {
+    position: absolute;
+
+    nav {
+        background-color: rgb(41 46 83 / 30%);
+        width: 90%;
+        height: 5rem;
+        margin: 45px 45px;
+        border-radius: 12px;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 1000;
+    }
+
+
+    div>span {
+        position: absolute;
+        background-color: rgb(41 46 83 / 100%);
+        color: white;
+        font-size: 30px;
+        border-radius: 10px;
+        margin-top: 14px;
+        margin-right: 35px;
+        padding: 4px;
+
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        margin-top: 25px;
+        margin-right: 420px;
+
+        li {
+            list-style: none;
+
+            a {
+                text-decoration: none;
+                color: white;
+                font-size: 16px;
+                padding: 35px;
+                white-space: nowrap;
+            }
+        }
+    }
+
+    a:active {
+        color: #3544b2;
+
+    }
+
+    a:hover {
+        border-bottom: 2px solid #3544b2;
+        padding-bottom: 4px;
+    }
+}
+#bord {
+    background-color: rgb(41 46 83 / 30%);
+    border: 1px solid rgb(41 46 83 / 30%);
+    border-radius: 10px;
+    width: 40%;
+    height: 25rem;
+    z-index: 1000;
+    top: 35%;
+    right: 30%;
+    //margin-top: 15rem;
+    //margin-right: 34rem;
+    position: absolute;
+    padding: 10px;
+
+    p {
+        color: white;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        color: white;
+        font-size: 30px;
+        text-align: center;
+    }
+
+}
+
+#skill {
+    position: absolute;
+    z-index: 1000;
+    top: 45%;
+    right: 25%;
+
+    span {
+        color: white;
+        margin: 30px;
+        border: 1px solid rgb(41 46 83 / 30%);
+        border-radius: 10px;
+        background-color: rgb(41 46 83 / 30%);
+        padding: 20px 20px;
+        display: inline-flex;
+    }
+
+    h2 {
+        color: white;
+        font-size: large;
+        text-align: center;
+
+    }
+}
+#bro {
+    border: 1px solid rgb(41 46 83 / 30%);
+    border-radius: 10px;
+    background-color: rgb(41 46 83 / 30%);
+    z-index: 1000;
+    width: 30%;
+    height: 20rem;
+    position: absolute;
+    top: 35%;
+    right:36%;
+   
+
+    h2 {
+        color: white;
+        font-size: 25px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    span {
+        color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+        font-size: 15px;
+    }
+   .imgyar{
+        width: 60%;
+        display: flex;
+        flex-direction: row;
+        margin-right: 30%;
+    }
+}
+
+}
+
+@media screen and (max-width:768px){
+  #bord {
+    background-color: rgb(41 46 83 / 30%);
+    border: 1px solid rgb(41 46 83 / 30%);
+    border-radius: 10px;
+    width: 50%;
+    height: 25rem;
+    z-index: 1000;
+    top: 28%;
+    right: 28%;
+    //margin-top: 15rem;
+    //margin-right: 34rem;
+    position: absolute;
+    padding: 10px;
+
+    p {
+        color: white;
+        font-size: 15px;
+        text-align: center;
+    }
+
+    h1 {
+        color: white;
+        font-size: 25px;
+        text-align: center;
+    }
+
+}  
+#skill {
+    position: absolute;
+    z-index: 1000;
+    top: 40%;
+    right: 18%;
+
+    span {
+        color: white;
+        margin: 30px;
+        border: 1px solid rgb(41 46 83 / 30%);
+        border-radius: 10px;
+        background-color: rgb(41 46 83 / 30%);
+        padding: 20px 20px;
+        display: inline-flex;
+    }
+
+    h2 {
+        color: white;
+        font-size: large;
+        text-align: center;
+
+    }
+}
+
+}
